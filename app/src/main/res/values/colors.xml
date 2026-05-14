@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="honey_amber">#F59E0B</color>
+    <color name="honey_dark">#92400E</color>
+    <color name="honey_light">#FEF3C7</color>
+    <color name="forest_green">#166534</color>
+    <color name="forest_light">#DCFCE7</color>
+    <color name="earth_brown">#78350F</color>
+    <color name="cream_white">#FFFBEB</color>
+</resources>
